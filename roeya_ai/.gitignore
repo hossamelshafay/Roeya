@@ -1,0 +1,92 @@
+# Secrets & Environment Files
+.env
+backend/.env
+*.env.local
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Python & Testing
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node & Deployment Caches
+node_modules/
+.vercel/
+
+# IDE & Editors
+.idea/
+.vscode/
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.bak
+tmp/
+
+# Jupyter & Training Caches
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+catboost_info/
+**/catboost_info/
+runs/
+wandb/
+
+# Large Datasets, Product Images & Downloaded Archives
+data/
+dataset/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.jsonl
+
+# Generated Outputs
+outputs/
+generated_images/
+
+# Legacy Archives & Large Model Checkpoints
+archive/
+models/dl/
+models/experiments/
+models/checkpoints/
+models/llm_cache/
+*.keras
+*.h5
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.npz
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentation
+docs/
+
+# Production private state and protected runtime artifacts.
+runtime/
+*.sqlite3
+*.sqlite3-*
+*.joblib
+*.parquet
+*.tflite
+models/
+output_dl/
+**/service-account*.json
+**/serviceAccount*.json
+**/*firebase-adminsdk*.json
+**/.aws/

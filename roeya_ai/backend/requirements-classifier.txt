@@ -1,0 +1,3 @@
+# Style analysis now uses the existing Gemini provider. Local classifier training
+# resources remain in pipeline/ and requirements-colab.txt for research only.
+-r requirements.txt

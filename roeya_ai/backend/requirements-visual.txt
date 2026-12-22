@@ -1,0 +1,4 @@
+# Optional CPU runtime for the recovered original TFLite exports, not weights.
+# Windows x86-64 / CPython 3.13 wheel verified on the publisher's PyPI listing.
+# Install into the existing environment only after interpreter/network access works.
+ai-edge-litert==2.4.1

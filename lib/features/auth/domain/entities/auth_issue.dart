@@ -1,0 +1,17 @@
+enum AuthIssue implements Exception {
+  invalidEmail,
+  invalidCredentials,
+  emailInUse,
+  weakPassword,
+  disabled,
+  network,
+  rateLimited,
+  providerUnavailable,
+  recaptcha,
+  smsUnavailable,
+  invalidPhone,
+  invalidCode,
+  expiredCode,
+  sessionLost,
+  unknown,
+}

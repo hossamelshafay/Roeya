@@ -1,0 +1,127 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# Local tooling, secrets, AI resources (never bundle these in the Android app).
+.tooling/
+**/.env
+**/.env.*
+!**/.env.example
+**/service-account*.json
+**/serviceAccount*.json
+**/*firebase-adminsdk*.json
+**/.aws/
+**/*.pem
+**/*.key
+**/credentials*.json
+**/*.jks
+**/*.keystore
+android/key.properties
+roeya_ai/data/
+roeya_ai/dataset/
+roeya_ai/models/
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/*.joblib
+**/*.parquet
+**/*.safetensors
+**/*.pth
+**/*.pt
+**/*.onnx
+**/*.h5
+**/*.keras
+**/*.jsonl
+
+# Local recovery archives, operational state and generated evidence.
+**/runtime/
+reports/implementation/source_backup_*.zip
+reports/implementation/*.zip
+reports/implementation/protected_*.json
+**/*.sqlite3
+**/*.sqlite3-*
+**/.gradle/
+**/ephemeral/
+**/.plugin_symlinks/
+**/local.properties
+
+# Original recovered model archives and private acceptance recovery evidence.
+*.rar
+*.tflite
+*.npz
+roeya_ai/output_dl/
+reports/acceptance/*.zip
+reports/acceptance/protected_*.json
+reports/acceptance/model_recovery/staging/
+firebase/*-debug.log
+firebase/.firebase/
+
+# Publication excludes local Firebase registration, credentials and evidence.
+/lib/firebase_options.dart
+**/google-services.json
+**/GoogleService-Info.plist
+/firebase.json
+/audits/
+/reports/
+/.vscode/
+/.agents/
+/.codex/
+**/AGENTS.md
+**/CODEX.md
+**/CLAUDE.md
+**/.dartServer/
+**/.pytest_cache/
+**/.ipynb_checkpoints/
+**/*.apk
+**/*.aab
+**/*.p12
+**/*.pfx
+**/*.iml
+/assets/screenshots/*.mp4
+/assets/screenshots/*.mov
+/roeya_ai/docs/

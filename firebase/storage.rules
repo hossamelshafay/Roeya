@@ -1,0 +1,17 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid
+        && (request.auth.token.get('email_verified', false) == true
+          || request.auth.token.get('phone_number', '').size() > 0);
+    }
+    match /users/{uid}/projects/{projectId}/{filename} {
+      allow read, delete: if owner(uid);
+      allow create, update: if owner(uid)
+        && filename.matches('(render|space|reference|logo)[.](jpg|png|webp|gif)')
+        && request.resource.size > 0 && request.resource.size <= 16 * 1024 * 1024
+        && request.resource.contentType.matches('image/(jpeg|png|webp|gif)');
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "roeya-firebase-emulator-tests",
+  "private": true,
+  "scripts": {
+    "test": "node --test rules.test.mjs",
+    "test:acceptance": "node run-acceptance.mjs"
+  },
+  "engines": {"node": ">=20"},
+  "overrides": {"@grpc/grpc-js": "1.13.6"},
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "5.0.2",
+    "firebase": "12.19.0"
+  }
+}
