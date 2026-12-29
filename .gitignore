@@ -125,3 +125,5 @@ firebase/.firebase/
 /assets/screenshots/*.mp4
 /assets/screenshots/*.mov
 /roeya_ai/docs/
+
+/ROEYA-ui/
